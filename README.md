@@ -19,6 +19,6 @@ A full-stack web application for managing property listings, real estate agents,
 - `resources/static/` – Responsive frontend interfaces
 
 ## How to Run
-1. Clone the repository: `git clone https://github.com/[yourusername]/real-estate-management-system.git`
+1. Clone the repository: `git clone https://github.com/panagiotakrm/real-estate-management-system.git`
 2. Run using Maven wrapper: `./mvnw spring-boot:run`
 3. Open `http://localhost:8080` in your browser.
